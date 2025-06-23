@@ -22,7 +22,7 @@ TF-CBT works by addressing these cognitive distortions through a combination of 
 
 **5. Narrative Building:** A key component of TF-CBT is helping the individual develop a coherent narrative of their trauma. This process involves telling their story in a way that helps them integrate the experience and regain a sense of control over their life.
 
-**6. Parental Involvement: **For children and adolescents, TF-CBT often involves the caregiver or parent. Parental involvement can help foster a supportive environment for the child and enhance the healing process.
+**6. Parental Involvement:** For children and adolescents, TF-CBT often involves the caregiver or parent. Parental involvement can help foster a supportive environment for the child and enhance the healing process.
 
 ### The Benefits of Trauma Focused Cognitive Behavioral Therapy
 
