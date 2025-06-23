@@ -12,7 +12,7 @@ The core of TF-CBT lies in the cognitive behavioral model, which is based on the
 
 TF-CBT works by addressing these cognitive distortions through a combination of psychoeducation, skill-building, and therapeutic techniques. The therapy typically involves the following components:
 
-**1. Psychoeducation: **This involves educating the individual about the effects of trauma on the brain and body. Understanding how trauma impacts mental health can reduce feelings of confusion or shame, making it easier to process difficult emotions.
+**1. Psychoeducation:** This involves educating the individual about the effects of trauma on the brain and body. Understanding how trauma impacts mental health can reduce feelings of confusion or shame, making it easier to process difficult emotions.
 
 **2. Cognitive Restructuring:** Individuals learn to identify and challenge negative or irrational thoughts related to their trauma. By replacing these thoughts with more balanced and realistic ones, they can begin to change the way they feel and behave.
 
