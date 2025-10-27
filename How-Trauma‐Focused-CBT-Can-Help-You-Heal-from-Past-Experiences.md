@@ -11,9 +11,13 @@ The foundation of Trauma-Focused CBT is rooted in cognitive-behavioral technique
 The process of Trauma-Focused CBT typically unfolds in stages, each designed to guide individuals through the emotional and psychological aspects of trauma healing.
 
 **1.	Psychoeducation:** In the early stages of TF-CBT, the therapist educates the individual about trauma and its effects on the brain and emotions. This is important because many people who have experienced trauma may not fully understand how it has impacted their lives. Learning about the connection between thoughts, emotions, and behaviors helps individuals gain insight into their symptoms and prepares them for the therapeutic work ahead.
+
 **2.	Cognitive Restructuring:** Once individuals have a foundational understanding of trauma, the next step is to address distorted or harmful thoughts related to the traumatic experience. For example, a person who has experienced abuse may hold the belief that they are worthless or that the trauma was their fault. Through cognitive restructuring, individuals learn to identify and challenge these negative beliefs, replacing them with healthier, more realistic thoughts.
+
 **3.	Emotional Regulation:** Emotional regulation skills are a core component of TF-CBT. Trauma often leads to intense and overwhelming emotions, such as anxiety, anger, and sadness. These emotions can be difficult to manage, but learning how to regulate them is crucial for healing. Through TF-CBT, individuals learn coping strategies such as mindfulness, relaxation techniques, and grounding exercises that help them stay calm and focused during emotional distress.
+
 **4.	Gradual Exposure:** Gradual exposure is a key technique in TF-CBT. It involves gradually confronting the traumatic memories or situations that cause distress in a safe and controlled environment. Exposure therapy allows individuals to face their fears, process the trauma, and reduce the emotional charge associated with these memories. Over time, this helps to desensitize individuals to their trauma and promotes healing.
+
 **5.	Building Strength and Resilience:** Finally, Trauma-Focused CBT emphasizes the importance of building personal strength and resilience. Throughout the therapy process, individuals are encouraged to develop healthy coping strategies, improve their self-esteem, and build a positive future outlook. This empowers them to take control of their healing journey and move forward with a sense of hope and confidence.
 
 ### How Trauma-Focused CBT Helps Heal from Past Experiences
