@@ -108,11 +108,14 @@ Many therapists also integrate cultural competence into their practice, recogniz
 
 The term [Best Therapists In Chicago](https://www.chicagopsychtherapy.com/chicagotherapists) can mean different things depending on what you’re looking for. It could be someone highly experienced in trauma, a compassionate listener, a therapist who speaks your language, or someone with a flexible schedule.
 
-To find the right match, consider these tips:
+### To find the right match, consider these tips:
 
 •	Use reputable directories like Psychology Today or TherapyDen
+
 •	Ask friends, family, or your primary care doctor for referrals
+
 •	Search for therapists who specialize in your concerns
+
 •	Look for someone who offers a free phone consultation so you can assess comfort and fit
 
 Therapy is a deeply personal experience, and the "best" therapist is the one who helps you feel safe, heard, and empowered.
