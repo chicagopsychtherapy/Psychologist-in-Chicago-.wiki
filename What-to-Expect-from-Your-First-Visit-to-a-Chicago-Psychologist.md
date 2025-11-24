@@ -6,11 +6,17 @@ If you're in Chicago and considering therapy for the first time, you likely have
 Before we dive into the details of your first session, it’s helpful to understand why people seek therapy. While the reasons are deeply personal and vary widely, some of the most common ones include:
 
 •	Struggles with anxiety, depression, or mood swings
+
 •	Stress from work, family, or life transitions
+
 •	Relationship challenges or breakups
+
 •	Grief and loss
+
 •	Trauma or PTSD
+
 •	Self-esteem or body image issues
+
 •	A desire for self-growth and greater self-awareness
 
 You don’t need to be in a crisis to see a psychologist. Many individuals seek therapy as a form of self-care or personal development. No concern is too small to be addressed in therapy.
@@ -71,11 +77,16 @@ More than anything, your first session is about starting a relationship based on
 Many first-time therapy clients carry myths or misconceptions about what therapy is. Let’s debunk a few:
 
 **Myth:** Therapy is only for people with serious mental illness
+
 **Reality:** Therapy is for anyone who wants to improve their mental or emotional well-being. It's a proactive and empowering choice.
+
 **Myth:** The psychologist will tell me what to do
+
 **Reality:** Therapy is a collaborative process. Your psychologist may offer insights and tools, but you remain the expert on your life. Together, you'll 
 discover solutions that work for you.
+
 **Myth:** Talking about problems will make them worse
+
 **Reality:** While it might be uncomfortable at first, discussing your challenges helps you process them and gain clarity. Avoiding them often increases distress.
 
 ### What Happens After the First Session
