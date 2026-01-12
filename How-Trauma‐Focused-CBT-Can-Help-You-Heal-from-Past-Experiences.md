@@ -43,6 +43,7 @@ Many individuals who have experienced trauma feel isolated or unsafe, even in se
 **5. Empowers Individuals to Take Control of Their Healing**
 
 One of the most empowering aspects of TF-CBT is that it allows individuals to take an active role in their healing process. Rather than relying solely on the therapist to “fix” the issue, individuals are encouraged to develop their own coping strategies, confront their trauma, and challenge harmful thought patterns. This active participation in the therapy process fosters a sense of empowerment, helping individuals reclaim their lives and sense of agency.
+
 [Cognitive Behavioral Therapy for Social Anxiety](https://www.chicagopsychtherapy.com/floridatherapists)
 While Trauma-Focused CBT is specifically designed for individuals who have experienced trauma, Cognitive Behavioral Therapy (CBT) is also effective for treating other mental health conditions, such as social anxiety. Social anxiety is a common disorder characterized by intense fear or apprehension in social situations. Individuals with social anxiety often worry about being judged, embarrassed, or humiliated in front of others.
 
@@ -55,10 +56,15 @@ While the focus of Trauma-Focused CBT is on trauma and its effects, the principl
 Trauma-Focused CBT is suitable for anyone who has experienced trauma and is struggling to cope with the emotional aftermath. This includes individuals who have experienced:
 
 •	Childhood abuse or neglect
+
 •	Physical or sexual assault
+
 •	Natural disasters or accidents
+
 •	Witnessing violence or a traumatic event
+
 •	Military combat or war-related trauma
+
 •	Grief and loss of a loved one
 
 It is especially effective for individuals with PTSD, depression, anxiety, and other trauma-related disorders. While TF-CBT is often used with children and adolescents, adults can also benefit from this form of therapy.
